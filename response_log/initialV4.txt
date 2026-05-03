@@ -1,0 +1,155 @@
+╔══════════════════════════════════════════════════╗
+║          🌾  FarmerFinance Agent  🌾             ║
+╠══════════════════════════════════════════════════╣
+║  Farmer   : farmer_001                           ║
+║  Income   : ₹0                                   ║
+║  Expense  : ₹0                                   ║
+║  Balance  : ₹0                                   ║
+╠══════════════════════════════════════════════════╣
+║  Colab URL: https://concave-epilepsy-undrafted.n ║
+╚══════════════════════════════════════════════════╝
+
+Type your message (or 'quit' / 'exit' to stop).
+----------------------------------------------------
+
+🧑‍🌾 You: alr i got back my 2lack from ramasamy which i previously gave it to him and spent 15k
+ on emi
+[DB] INSERT OK — id=1  total rows for farmer_001: 1
+[TOOL] log_transaction → ₹200,000 loan_received income
+[DB] INSERT OK — id=2  total rows for farmer_001: 2
+[TOOL] log_transaction → ₹15,000 loan_repayment expense
+[DEBUG] Messages going into second POST:
+  role=system content=You are FarmerFinance, a financial assistant for farmers in
+  role=user content=alr i got back my 2lack from ramasamy which i previously gav
+  role=assistant content=[{'function': {'arguments': {'amount': 200000, 'category': '
+  role=tool content={"success": true, "id": 1}
+  role=tool content={"success": true, "id": 2}
+
+🤖 FarmerFinance:  Recorded your transaction: Received ₹200,000 as loan repayment from Ramasamy
+and spent ₹15,000 on EMI. Your finances are now up-to-date!
+
+🧑‍🌾 You: i spent 50k on ploughing and 20k on labour charges
+[AGENT] Model skipped tools — retrying with tool nudge...
+[DB] INSERT OK — id=3  total rows for farmer_001: 3
+[TOOL] log_transaction → ₹50,000 plowing expense
+[DB] INSERT OK — id=4  total rows for farmer_001: 4
+[TOOL] log_transaction → ₹20,000 labor expense
+[DEBUG] Messages going into second POST:
+  role=system content=You are FarmerFinance, a financial assistant for farmers in
+  role=user content=alr i got back my 2lack from ramasamy which i previously gav
+  role=assistant content= Recorded your transaction: Received ₹200,000 as loan repaym
+  role=user content=i spent 50k on ploughing and 20k on labour charges
+  role=assistant content=
+  role=user content=You must call log_transaction for each transaction mentioned
+  role=assistant content=[{'function': {'arguments': {'amount': 50000, 'category': 'p
+  role=tool content={"success": true, "id": 3}
+  role=tool content={"success": true, "id": 4}
+
+🤖 FarmerFinance:  Recorded your transaction: Spent ₹50,000 on ploughing and ₹20,000 on labour harges. Your finances are now up-to-date!
+
+🧑‍🌾 You: show me the transaction history and the expenses and the incomes
+[TOOL] get_recent_transactions → last 10
+[DEBUG] Messages going into second POST:
+  role=system content=You are FarmerFinance, a financial assistant for farmers in
+  role=user content=alr i got back my 2lack from ramasamy which i previously gav
+  role=assistant content= Recorded your transaction: Received ₹200,000 as loan repaym
+  role=user content=i spent 50k on ploughing and 20k on labour charges
+  role=assistant content= Recorded your transaction: Spent ₹50,000 on ploughing and ₹
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=[{'function': {'arguments': {'limit': 10}, 'index': 0, 'name
+  role=tool content=[{"id": 4, "farmer_id": "farmer_001", "date": "2026-05-03",
+
+🤖 FarmerFinance:
+
+🧑‍🌾 You: show me the transaction history and the expenses and the incomes
+[skipped — same as previous message]
+
+🧑‍🌾 You: show me the transaction history and the expenses and the incomes
+[skipped — same as previous message]
+
+🧑‍🌾 You: show me the transaction history and the expenses and the incomes in a proper table
+[TOOL] get_recent_transactions → last 20
+[DEBUG] Messages going into second POST:
+  role=system content=You are FarmerFinance, a financial assistant for farmers in
+  role=user content=alr i got back my 2lack from ramasamy which i previously gav
+  role=assistant content= Recorded your transaction: Received ₹200,000 as loan repaym
+  role=user content=i spent 50k on ploughing and 20k on labour charges
+  role=assistant content= Recorded your transaction: Spent ₹50,000 on ploughing and ₹
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=[{'function': {'arguments': {'limit': 20}, 'index': 0, 'name
+  role=tool content=[{"id": 4, "farmer_id": "farmer_001", "date": "2026-05-03",
+
+🤖 FarmerFinance: Here is your transaction history as of today:
+
+| Transaction Date | Type    | Amount (₹) | Category         | Description                     |------------------|---------|-----------|------------------|---------------------------------|
+| 2026-05-03       | Income  | 2,00,000  | Loan Received    | Received loan repayment from Ramaamy |
+| 2026-05-03       | Expense | 15,000    | Loan Repayment   | Paid EMI                         | 2026-05-03       | Expense | 50,000    | Plowing          | Spent on ploughing               | 2026-05-03       | Expense | 20,000    | Labor            | Spent on labour charges          
+In terms of income and expenses:
+- Total Income: ₹2,00,000 (Loan Received)
+- Total Expenses: ₹85,000 (EMI + Ploughing + Labour Charges)
+
+Feel free to ask if you need further details!
+
+🧑‍🌾 You: i forgot the mention something... i also gave around 30k to siva for the motor repair
+s day before yesterday
+[DB] INSERT OK — id=5  total rows for farmer_001: 5
+[TOOL] log_transaction → ₹30,000 other_expense expense
+[TOOL] get_recent_transactions → last 10
+[DEBUG] Messages going into second POST:
+  role=system content=You are FarmerFinance, a financial assistant for farmers in
+  role=user content=alr i got back my 2lack from ramasamy which i previously gav
+  role=assistant content= Recorded your transaction: Spent ₹50,000 on ploughing and ₹
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=Here is your transaction history as of today:
+
+| Transaction
+  role=user content=i forgot the mention something... i also gave around 30k to
+  role=assistant content=[{'function': {'arguments': {'amount': 30000, 'category': 'o
+  role=tool content={"success": true, "id": 5}
+  role=tool content=[{"id": 5, "farmer_id": "farmer_001", "date": "2026-05-01",
+
+🤖 FarmerFinance:  Recorded your transaction: Spent ₹30,000 on motor repairs with Siva.
+
+Here is your updated transaction history:
+
+| Transaction Date | Type    | Amount (₹) | Category         | Description                     ||------------------|---------|-----------|------------------|---------------------------------| 
+| 2026-05-01       | Expense | 30,000    | Other Expense    | Paid Siva for motor repairs     | 
+| 2026-05-03       | Income  | 2,00,000  | Loan Received    | Received loan repayment from Ramasamy |
+| 2026-05-03       | Expense | 15,000    | Loan Repayment   | Paid EMI                         || 2026-05-03       | Expense | 50,000    | Plowing          | Spent on ploughing               || 2026-05-03       | Expense | 20,000    | Labor            | Spent on labour charges          |
+
+In terms of income and expenses:
+- Total Income: ₹2,00,000 (Loan Received)
+- Total Expenses: ₹1,15,000 (EMI + Ploughing + Labour Charges + Motor Repairs)
+
+Feel free to ask if you need further details!
+
+🧑‍🌾 You:  what is my ballance?
+[TOOL] get_balance_summary
+[DEBUG] Messages going into second POST:
+  role=system content=You are FarmerFinance, a financial assistant for farmers in
+  role=user content=alr i got back my 2lack from ramasamy which i previously gav
+  role=assistant content= Recorded your transaction: Received ₹200,000 as loan repaym
+  role=user content=i spent 50k on ploughing and 20k on labour charges
+  role=assistant content= Recorded your transaction: Spent ₹50,000 on ploughing and ₹
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=
+  role=user content=show me the transaction history and the expenses and the inc
+  role=assistant content=Here is your transaction history as of today:
+
+| Transaction
+  role=user content=i forgot the mention something... i also gave around 30k to
+  role=assistant content= Recorded your transaction: Spent ₹30,000 on motor repairs w
+  role=user content=what is my ballance?
+  role=assistant content=[{'function': {'arguments': {}, 'index': 0, 'name': 'get_bal
+  role=tool content={"total_income": 200000.0, "total_expense": 115000.0, "net_b
+
+🤖 FarmerFinance: Your current net balance is ₹85,000. This includes total income of ₹2,00,000 and total expenses of ₹1,15,000 as of today.
+
+Feel free to ask if you need any more details or assistance!
+
+🧑‍🌾 You:
+Goodbye! 👋

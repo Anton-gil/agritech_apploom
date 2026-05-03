@@ -1,0 +1,21 @@
+# SQLite database — never commit real data
+farmerfinance/farmer.db
+*.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,86 @@
+╔══════════════════════════════════════════════════╗
+║          🌾  FarmerFinance Agent  🌾             ║
+╠══════════════════════════════════════════════════╣
+║  Farmer   : farmer_001                           ║
+║  Income   : ₹0                                   ║
+║  Expense  : ₹0                                   ║
+║  Balance  : ₹0                                   ║
+╠══════════════════════════════════════════════════╣
+║  Colab URL: https://concave-epilepsy-undrafted.n ║
+╚══════════════════════════════════════════════════╝
+
+Type your message (or 'quit' / 'exit' to stop).
+----------------------------------------------------
+
+🧑‍🌾 You: show me the transaction history and the expenses and the incomes
+[TOOL] get_recent_transactions → last 10
+[TOOL] get_balance_summary
+
+🤖 FarmerFinance: Here's the transaction history and your financial summary for today:
+
+- You spent ₹5,000 on seeds.
+- You also spent ₹3,000 on fertilizer.
+
+Your total expenses amount to ₹8,000, resulting in a net balance of -₹8,000.
+
+If you need any further details or have more transactions to log, feel free to share!
+
+⚠️  [Warning: transaction may not have been saved — please repeat it]
+
+🧑‍🌾 You: alr i got back my 2lack from ramasamy which i previously gave it to him and spent 15k
+ on emi
+[DB] INSERT OK — id=10  total rows for TN001: 1
+[TOOL] log_transaction → ₹200,000 loan_received income
+[DB] INSERT OK — id=11  total rows for TN001: 2
+[TOOL] log_transaction → ₹15,000 loan_repayment expense
+
+🤖 FarmerFinance: Your transactions have been recorded successfully:
+
+- Loan repayment received of ₹200,000.
+- EMI repayment expense of ₹15,000.
+
+These updates will help you keep track of your finances. If you need any further assistance or more transactions to log, feel free to let me know!
+
+🧑‍🌾 You: i spent 50k on ploughing and 20k on labour charges
+[DB] INSERT OK — id=12  total rows for FAR123456789: 1
+[TOOL] log_transaction → ₹50,000 plowing expense
+[DB] INSERT OK — id=13  total rows for FAR123456789: 2
+[TOOL] log_transaction → ₹20,000 labor expense
+
+🤖 FarmerFinance: Your transactions have been recorded successfully:
+
+- Ploughing expense of ₹50,000.
+- Labour charges expense of ₹20,000.
+
+These updates will help you keep track of your expenses. If you need to log any more transactions or check your financials, feel free to let me know!
+
+🧑‍🌾 You: alr gimme the transaction history and expenses and income list also
+[TOOL] get_recent_transactions → last 10
+[TOOL] get_balance_summary
+
+🤖 FarmerFinance: Here is your transaction history and financial summary for today:
+
+### Recent Transactions:
+1. **Date:** 2026-05-03
+   **Type:** Expense
+   **Amount:** ₹3,000
+   **Category:** Fertilizer
+   **Description:** Purchase of fertilizer
+
+2. **Date:** 2026-05-03
+   **Type:** Expense
+   **Amount:** ₹5,000
+   **Category:** Seeds
+   **Description:** Purchase of seeds
+
+### Financial Summary:
+- **Total Income:** ₹0
+- **Total Expenses:** ₹8,000
+- **Net Balance:** -₹8,000
+
+If you need any further assistance or more transactions to log, feel free to let me know!       
+
+⚠️  [Warning: transaction may not have been saved — please repeat it]
+
+🧑‍🌾 You:
+Goodbye! 👋
